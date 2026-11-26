@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texts From Your Future Self</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0b0b10;
+    color: #f2f2f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 16px;
+  }
+  header { text-align: center; margin-bottom: 28px; }
+  header h1 { font-size: 22px; letter-spacing: .02em; }
+  header p { color: #9a9aad; font-size: 14px; margin-top: 6px; }
+  .phone {
+    width: min(380px, 100%);
+    background: #17171f;
+    border: 1px solid #2c2c3a;
+    border-radius: 36px;
+    padding: 14px 14px 20px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.55);
+  }
+  .notch {
+    width: 110px; height: 22px; background: #000;
+    border-radius: 12px; margin: 0 auto 14px;
+  }
+  .chat-head {
+    display: flex; align-items: center; gap: 10px;
+    padding: 6px 8px 14px; border-bottom: 1px solid #262633;
+  }
+  .avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, #7c5cff, #00c2ff);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 700; color: #fff;
+  }
+  .chat-head .name { font-weight: 700; font-size: 16px; }
+  .chat-head .status { color: #37d67a; font-size: 12px; margin-top: 2px; }
+  .messages { padding: 18px 6px 8px; display: flex; flex-direction: column; gap: 10px; }
+  .bubble {
+    max-width: 88%;
+    background: #2b2b3a;
+    color: #fff;
+    padding: 12px 14px;
+    border-radius: 20px 20px 20px 6px;
+    font-size: 16px; line-height: 1.45;
+  }
+  .time { color: #8a8a9e; font-size: 11px; margin-left: 8px; }
+  .reply {
+    align-self: flex-end;
+    background: #0b84ff;
+    border-radius: 20px 20px 6px 20px;
+  }
+  .typing {
+    display: inline-flex; gap: 5px; padding: 12px 16px;
+    background: #2b2b3a; border-radius: 20px 20px 20px 6px; width: fit-content;
+  }
+  .typing span {
+    width: 8px; height: 8px; border-radius: 50%; background: #8a8a9e;
+    animation: blink 1.2s infinite;
+  }
+  .typing span:nth-child(2) { animation-delay: .2s; }
+  .typing span:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: .3; } 40% { opacity: 1; } }
+  .caption { text-align: center; color: #9a9aad; font-size: 13px; margin-top: 22px; max-width: 380px; line-height: 1.5; }
+  .caption b { color: #e8e8f0; }
+  footer { margin-top: auto; padding-top: 28px; color: #66667a; font-size: 12px; text-align: center; }
+  footer a { color: #8ab4ff; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Texts From Your Future Self</h1>
+    <p>A make.fun entry — one text, 146 characters, no setup.</p>
+  </header>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="chat-head">
+      <div class="avatar">Y</div>
+      <div>
+        <div class="name">Future You</div>
+        <div class="status">online · from 10 years ahead</div>
+      </div>
+    </div>
+    <div class="messages">
+      <div class="bubble">Future you here. We did it — we finally became the person we always wanted to be. Bad news: present you still has to do all the work. No pressure.<span class="time">23:31</span></div>
+      <div class="bubble reply">wait. that's it? that's the whole message?<span class="time">23:32 ✓✓</span></div>
+      <div class="typing"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+
+  <p class="caption">The entry, exactly as it would arrive. <b>146 characters</b> — under the
+  200-character limit. <code>main.ts</code> writes it to <code>/output/entry.txt</code>.</p>
+
+  <footer>
+    Entry for <a href="https://make.fun/bounty/u-motasimfuad-texts-from-your-future-self-dd44595e">Texts From Your Future Self</a> on make.fun ·
+    <a href="https://make.fun/r/v4m1pbv2">make.fun</a>
+  </footer>
+</body>
+</html>
